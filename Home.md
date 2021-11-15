@@ -13,7 +13,6 @@
 |Test Case #2|Read|
 |--------|-----------|
 |Description|Load the data from obres.json and show them in the UI. The JList is a JList<Obra>|
-|Expected output|The data of every obra is shown in a line of the JList.|
 |Expected output|The data of every obra is shown in a line of the JList|
 |Actual output|The data of every obra is shown in a line of the JList.|
 |Pass|*YES*/NO|
