@@ -1,6 +1,6 @@
 ## Reviewing Alejo Benjamin code ‘OpusList’.
 
-*Functionality: Test Cases **10*-10
+*Functionality: Test Cases (12-12) **10*-10
 
 
 |Test Case #1|Clone|
@@ -100,7 +100,7 @@ In InsertDialog.java, DeleteDialog.java and UpdateDialog.java are using practica
 
 ## Reviewing Joan Andreu code ‘OpusList’.
 
-*Functionality: Test Cases **0.17*-10
+*Functionality: Test Cases (3-12) **2.5*-10
 
 |Test Case #1|Clone and Build|
 |--------|-----------|
